@@ -72,7 +72,7 @@ namespace ElephantHunt
         {
             christmasEndingOverlay.transform.SetAsLastSibling();
             christmasEndingOverlay.SetActive(true);
-            christmasEndingText.text = "Du skjöt elefanten! Koden till kupans juljakt är DJUGL";
+            christmasEndingText.text = "Du sköt elefanten! Koden till kupans juljakt är DJUGL";
             christmasEndingBackground.color = WithAlpha(Color.black, 0f);
             christmasEndingText.color = WithAlpha(Color.white, 0f);
 

@@ -404,7 +404,7 @@ public static class BuildElephantHunt
 
         Image endingBackground = UiImage("ChristmasEndingOverlay", canvasObject.transform, new Color(0f, 0f, 0f, 0f), Vector2.zero);
         Anchor(endingBackground.rectTransform, Vector2.zero, Vector2.one, new Vector2(0.5f, 0.5f), Vector2.zero, Vector2.zero);
-        Text endingText = UiText("ChristmasEndingText", endingBackground.transform, "Du skjöt elefanten! Koden till kupans juljakt är DJUGL", 56, TextAnchor.MiddleCenter);
+        Text endingText = UiText("ChristmasEndingText", endingBackground.transform, "Du sköt elefanten! Koden till kupans juljakt är DJUGL", 56, TextAnchor.MiddleCenter);
         endingText.fontStyle = FontStyle.Bold;
         Anchor(endingText.rectTransform, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(1400f, 240f));
 

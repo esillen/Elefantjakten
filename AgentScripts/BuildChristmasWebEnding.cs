@@ -7,7 +7,7 @@ using UnityEngine;
 public static class BuildChristmasWebEnding
 {
     private const string ScenePath = "Assets/ElephantHunt/Scenes/JungleClearing.unity";
-    private const string EndingText = "Du skjöt elefanten! Koden till kupans juljakt är DJUGL";
+    private const string EndingText = "Du sköt elefanten! Koden till kupans juljakt är DJUGL";
 
     public static string Build()
     {
